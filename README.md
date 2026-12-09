@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://github.com/Samatic69/telegram-bot-manager"><img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"></a>
   <a href="https://github.com/Samatic69/telegram-bot-manager"><img alt="Telegram automation" src="https://img.shields.io/badge/Telegram-Automation-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
-  <img alt="Open to practical problems" src="https://img.shields.io/badge/Focus-Practical%20tools-1f8a83?style=flat-square">
+  <img alt="Focus: practical tools" src="https://img.shields.io/badge/Focus-Practical%20tools-1f8a83?style=flat-square">
 </p>
 
-<h1 align="center">Hi, I’m Seyed Ahmad Mousavi 👋</h1>
+<h1 align="center">Hi, I’m Samatic 👋</h1>
 
 <p align="center">
   I build practical software for real-world workflows, with a current focus on PHP tools and Telegram automation.
@@ -37,12 +37,12 @@ A self-hosted tool for managing approved files on shared hosting.
 
 ## فارسی
 
-من سید احمد موسوی هستم و روی ساخت ابزارهای کاربردی با PHP و اتوماسیون تلگرام کار می‌کنم. تمرکزم روی تبدیل نیازهای واقعی به نرم‌افزار قابل نصب، قابل استفاده و مستند است.
+من Samatic هستم و روی ساخت ابزارهای کاربردی با PHP و اتوماسیون تلگرام کار می‌کنم؛ با تمرکز بر ابزارهای قابل نصب، قابل استفاده و مستند.
 
 پروژهٔ شاخص من، [مدیریت فایل تلگرام](https://github.com/Samatic69/telegram-bot-manager)، برای مدیریت فایل‌های تأییدشده روی هاست اشتراکی طراحی شده است.
 
 ---
 
 <p align="center">
-  <i>Building one useful improvement at a time.</i>
+  <i>Practical software, built one improvement at a time.</i>
 </p>
